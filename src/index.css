@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    background-color: #162447;
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Nunito', system-ui, sans-serif;
+}
+
+.cartoon-outline {
+  text-shadow:
+    -2px -2px 0 #171c3a,
+     2px -2px 0 #171c3a,
+    -2px  2px 0 #171c3a,
+     2px  2px 0 #171c3a,
+     0px  4px 0 #0f1329;
+}
+
+.cartoon-card {
+  background: rgba(24, 34, 74, 0.94);
+  border: 3px solid #ffd166;
+  box-shadow: 0 8px 0 #0f1636, 0 16px 32px rgba(9, 13, 35, 0.55);
+}
+
+.cartoon-btn-primary {
+  background-color: #ffb703;
+  color: #1a1423;
+  border: 3px solid #1a1423;
+  box-shadow: 0 5px 0 #c97b00;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 110ms ease;
+}
+.cartoon-btn-primary:hover:not(:disabled) {
+  background-color: #ffd166;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #c97b00;
+}
+.cartoon-btn-primary:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #c97b00;
+}
+
+.cartoon-btn-secondary {
+  background-color: #2ec4b6;
+  color: #0e1b2a;
+  border: 3px solid #102033;
+  box-shadow: 0 4px 0 #167a72;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 110ms ease;
+}
+.cartoon-btn-secondary:hover:not(:disabled) {
+  background-color: #48e5d6;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #167a72;
+}
+.cartoon-btn-secondary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #167a72;
+}
+
+.cartoon-btn-dark {
+  background-color: #27376e;
+  color: #fff8e7;
+  border: 3px solid #121b3d;
+  box-shadow: 0 4px 0 #0e1530;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 110ms ease;
+}
+.cartoon-btn-dark:hover:not(:disabled) {
+  background-color: #364b91;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #0e1530;
+}
+.cartoon-btn-dark:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #0e1530;
+}
+
+.cartoon-btn-danger {
+  background-color: #ff5964;
+  color: #ffffff;
+  border: 3px solid #2b0f16;
+  box-shadow: 0 4px 0 #a8202c;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 110ms ease;
+}
+.cartoon-btn-danger:hover:not(:disabled) {
+  background-color: #ff757e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #a8202c;
+}
+.cartoon-btn-danger:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #a8202c;
+}
